@@ -34,7 +34,7 @@ A **Mage** egy kis szélességű lövedéket tud használni, majd második szint
 * [Hero.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Hero.cs)
 * [Mage.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Mage.cs)
 * [Ranger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Ranger.cs)
-* Player.cs
+* [Player2D.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Player2D.cs)
 * Inventory.cs
 * Slot.cs
 * Items.cs
