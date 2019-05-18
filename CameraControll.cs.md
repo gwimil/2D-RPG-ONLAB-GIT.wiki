@@ -1,5 +1,6 @@
 # CameraControll
-
+## Leírás
+Távolodó Kamera működéséért felelős Script.
 ## Attribútumok
 * `public float m_DampTime = 0.2f;` Hozzávetőleges idő a kamerának az újrafókuszáláshoz
 * `public float m_ScreenEdgeBuffer = 4f;` Helya legalsó és legfölső célpont és a képernyő széle között
