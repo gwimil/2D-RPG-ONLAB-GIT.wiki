@@ -55,7 +55,15 @@ Küldetések lehetnek például:
 * EventSystem
 ## Ellenségek
 ### Leírás
-
-
+A játékban ellenséges egységek találhatók. Ezek az ellenséges egységek vagy alapból megtalálhatók, vagy egy _spawner_ segítségével jöhetnek létre.
+Ellenségek fajtái éppen:
+1. Passzív egységek, amelyek nem támadnak rád, még ha megtámadod őket akkor sem.
+2. Ellenséges egységek, amelyek megtámadnak, hogyha látókörükbe kerülsz.
+3. _Spawner_-ek amelyek valamilyen egységet hoznak létre maguk köré. Ha megsemmisül, akkor a létrehozott egységei is megsemmisülnek.
+Ezen ellenfelek mindegyike megtámadható, és elpusztítható. 
+Különböző egységeknek különböző támadásai és sebzéseik vannak. Az ellenséges egységek, ha meglátnak egy hőst akkor egyből az ő irányukba kezdenek el mozogni, majd ha elég közel értek elkezdenek támadni.
+Ellenfelek megjelenhetnek bármilyen pályarészen.
+Ha egy ellenséges egység megsemmisül, akkor egy zsákot dob maga után, ami egy tárgyat tartalmaz. Ezt a tárgyat egy hős felveheti, ami után a zsák eltűnik.
+### Script
 
 
