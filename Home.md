@@ -35,12 +35,12 @@ A **Mage** egy kis szélességű lövedéket tud használni, majd második szint
 * [Mage.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Mage.cs)
 * [Ranger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Ranger.cs)
 * [Player2D.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Player2D.cs)
-* Inventory.cs
-* Slot.cs
-* Items.cs
-* Equippable.cs
+* [inventory.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Inventory.cs)
+* [Slot.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Slot.cs)
+* [Items.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Items.cs)
+* [Equippable.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Equippable.cs)
 * Potions.cs
-* ItemManager.cs
+* [ItemManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ItemManager.cs)
 * Projectiles.cs
 ## Küldetések
 ### Leírás
