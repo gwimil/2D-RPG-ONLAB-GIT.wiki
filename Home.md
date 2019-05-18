@@ -94,7 +94,7 @@ Az **Inventory UI**-ban a játékosok a mozgást befolyásoló billentyűzet gom
 A menüben lehet kiválasztani a játékosok számát, és a hozzájuk tartozó hősöket. 
 Itt a mozgást befolyásoló billentyűzet gombokkal lehet mozogni, egérre nincsen szükség.
 ### Scriptek
-* CameraControll.cs
+* [CameraControll.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/CameraControll.cs)
 * CameraManager.cs
 * UIManager.cs
 * Menu.cs
