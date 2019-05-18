@@ -17,8 +17,17 @@ A játékban éppen most 2 különböző pályarész található, amit sokfélek
 A játékban a játékos és a hős karakterek el vannak különítve egymástól. Az elején ki lehet választani a játékosok számát(1-3), majd mindegyik játékos bír magához egy hőst választani. Mindegyik játékos egyszerre egy hőst irányíthat. A játékoshoz egy hős szorosan hozzá van kapcsolódva. Az irányítás nem a hőshöz van kötve, hanem a játékoshoz, a játékoshoz tartozik az input, ami kivált egy eseményt a saját hősénél.
 A játékban két karakter található, egy **Mage**(Varázsló) és egy **Ranger**(Íjász). A karakterek száma tetszőlegesen bővíthető. 
 Mindegyik hősnek külön szintje van. A szerzett tapasztalati pontok szétosztódnak az éppen jelenlévő hősök között.
-
-Minden hőshöz tartozik saját inventory, amelyen belül a felvett itemeit tárolja el. Ezen kívül minden hős fel bír magára venni egy sisakot, egy mellvértet, egy fegyvert, egy cipőt és egy kesztyűt, amelyek a hősök stat-jait növelik.
+### Inventory és tárgyak
+Minden hőshöz tartozik saját _inventory_, amelyen belül a felvett _item_-eit tárolja el. Ezen kívül minden hős fel bír magára venni egy sisakot, egy mellvértet, egy fegyvert, egy cipőt és egy kesztyűt, amelyek a hősök _stat_-jait növelik.
+A játékban különböző tárgyak találhatók meg, potion-ök, felvehető tárgyak, és egyéb tárgyak.
+1. A `potion`-ök felhasználásával egy játékos ideiglenesen erősítést, vagy netán gyengítést 
+kaphat.
+2. Felvehető tárgyakat, a hős fel bírja magára venni.
+3. Egyéb tárgyak lehetnek küldetéshez szükségesek, később majd eladni is el lehet őket.
+Ezeken kívül található egy **ItemManager.cs**, amiben az összes tárgy megtalálható.
+### Képességek
+Mindegyik hősnek saját fegyverei és képességei vannak. A hős szintjének növelésével elérhető lesznek további képességek. Ha egy képességet használata elér egy bizonyos mennyiséget, akkor az erősebb lesz. Mindegyik képesség _mana_-ba kerül és csak bizonyos időközönként lehet használni újra.
+A **Ranger** alapból egy nyilat bír kilőni, de ha eléri a kettes szintet, akkor _unlock_-olódik az 1-es számú _spell_-je, amivel 5 irányba tud kilőni nyilat egyszerre.
 ### Scriptek
 * Hero.cs
 * Mage.cs
@@ -26,7 +35,10 @@ Minden hőshöz tartozik saját inventory, amelyen belül a felvett itemeit tár
 * Player.cs
 * Inventory.cs
 * Slot.cs
-* 
-
+* Items.cs
+* Equippable.cs
+* Potions.cs
+* ItemManager.cs
+## 
 
 
