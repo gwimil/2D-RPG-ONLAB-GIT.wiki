@@ -115,6 +115,9 @@ Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre t
 ### Egyéb Scriptek
 * Spinner.cs
 * MenuData.cs
+## Megjegyzések
+### NameSpace
+A legtöbb Script, az _EventCallbacks_ namespace-ben található.
 
 
 
