@@ -9,7 +9,7 @@ A játékban éppen most 2 különböző pályarész található, amit sokfélek
 1. Előre összerakott pályák, amelyek előre meg vannak tervezve. Ezeknek az pályáknak és elemeinek a pozíciója és kinézete nem változik meg új játék kezdetével, vagy az idő múlásával.
 2. Procedurálisan generált barlangok is megtalálhatók, melyek minden egyes alkalommal újra vannak generálva.
 ### Scriptek
-* ObjectArray.cs
+* [ObjectArray.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ObjectArray.cs)
 * MapGenerator.cs
 * MeshGenerator.cs
 ## Karakter
