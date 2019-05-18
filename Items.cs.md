@@ -13,4 +13,4 @@ Egy tárgyat reprezentál.
 * Tárgy vételi ára(float)
 ## Függvények
 ### Publikus
-* **Drop()** Tárgy eldobása egy **Bag**-ben létrehozva.
+* `Drop()` Tárgy eldobása egy **Bag**-ben létrehozva.
