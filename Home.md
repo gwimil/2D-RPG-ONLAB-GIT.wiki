@@ -31,7 +31,7 @@ Mindegyik hősnek saját fegyverei és képességei vannak. A hős szintjének n
 A **Ranger** alapból egy nyilat bír kilőni, de ha eléri a kettes szintet, akkor _unlock_-olódik az 1-es számú _spell_-je, amivel 5 irányba tud kilőni nyilat egyszerre.
 A **Mage** egy kis szélességű lövedéket tud használni, majd második szinten egy nagyobb szélességű tűzcsóvát, ami többet sebez.
 ### Scriptek
-* Hero.cs
+* [Hero.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Hero.cs)
 * Mage.cs
 * Ranger.cs
 * Player.cs
