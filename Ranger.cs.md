@@ -1,7 +1,8 @@
 # Ranger.cs
 [Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
-**Ranger** hős támadásai és tapasztalati pont szerzése.
+**Ranger** hős támadásai és tapasztalati pont szerzése. 
+A [Hero.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Hero.cs) osztályból származik le.
 ## Attribútumok
 ### Publikus
 * Referencia az alap támadás Projectile-ra(Projectile)
