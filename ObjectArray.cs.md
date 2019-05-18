@@ -1,9 +1,10 @@
 # ObjectArray.cs
+[Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
 Egy adott objektumot lemásol és létrehoz maga mellé megadott pozícióba megadott darabszámú másolatot.
 ## Attribútumok
 ### Publikus
-* `publicObjektum amit le akarunk másolni(GameObject)
+* publicObjektum amit le akarunk másolni(GameObject)
 * Darabszám amennyi másolatot akarunk(int)
 * Távolság két objektum között(float)
 * Horizontálisan vagy vertikálisan akarjuk a másolatokat lehelyezni(bool)
