@@ -24,6 +24,7 @@ A játékban különböző tárgyak találhatók meg, potion-ök, felvehető tá
 kaphat.
 2. Felvehető tárgyakat, a hős fel bírja magára venni.
 3. Egyéb tárgyak lehetnek küldetéshez szükségesek, később majd eladni is el lehet őket.
+
 Ezeken kívül található egy **ItemManager.cs**, amiben az összes tárgy megtalálható.
 ### Képességek
 Mindegyik hősnek saját fegyverei és képességei vannak. A hős szintjének növelésével elérhető lesznek további képességek. Ha egy képességet használata elér egy bizonyos mennyiséget, akkor az erősebb lesz. Mindegyik képesség _mana_-ba kerül és csak bizonyos időközönként lehet használni újra.
@@ -60,6 +61,7 @@ Ellenségek fajtái éppen:
 1. Passzív egységek, amelyek nem támadnak rád, még ha megtámadod őket akkor sem.
 2. Ellenséges egységek, amelyek megtámadnak, hogyha látókörükbe kerülsz.
 3. _Spawner_-ek amelyek valamilyen egységet hoznak létre maguk köré. Ha megsemmisül, akkor a létrehozott egységei is megsemmisülnek.
+
 Ezen ellenfelek mindegyike megtámadható, és elpusztítható. 
 Különböző egységeknek különböző támadásai és sebzéseik vannak. Az ellenséges egységek, ha meglátnak egy hőst akkor egyből az ő irányukba kezdenek el mozogni, majd ha elég közel értek elkezdenek támadni.
 Ellenfelek megjelenhetnek bármilyen pályarészen.
