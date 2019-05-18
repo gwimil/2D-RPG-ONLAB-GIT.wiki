@@ -36,6 +36,7 @@ El vannak tárolva attribútumonként a:
 * Hős mennyi zsák mellett van éppen(int)
 * Hős teleporton van-e(bool)
 * Teleportnak a neve(string)
+
 ### Protected
 * Első spell maradék töltöttségi ideje(float)
 * Második spell maradék töltöttségi ideje(float)
@@ -57,29 +58,30 @@ El vannak tárolva attribútumonként a:
 * Guid, ami spawner meghalásának event-jének feliratkozásához szükséges.(Guid)
 * Referencia a spriteRenderer-re(SpriteRenderer)
 ## Függvények
+
 ### Publikus
 * `Move(Vector2 position)` Mozgatja a hős objektumot a kapott pozícióra, majd a mozgás iránya szerint beállítja a megfelelő **Sprite**-ot az objektumnak.
 * `CollideWithBag(bool b)` Ha egy zsák közelébe ér akkor egyel növeli a közelben lévő zsákok számát, ha eltávolodik akkor csökkenti.
 * `TakeDamage(float amount)` Hős **HP**-jának lecsökkentése, majd **UI **beállítása. Ha kevesebb mint 0 **HP**-ja marad a hősnek, akkor meghal.
 * `abstract Attack();` Hős alap **támadása**.
-* `abstract UseSkill(int i);` Hős bizonyos **képességének **használata.
+* `abstract UseSkill(int i);` Hős bizonyos **képességének** használata.
+* `GetExp(int exp);` Hős adott mennyiségű tapasztalati pontot kap
 * `AddItemToInventory(Items i)` Hős **inventory**-jába egy adott tárgy felvétele.
+
 ### Protected
 * `Start()` Attribútumok **inicializálása**, **event**-ekre való feliratkozás.
 * `Update()` Hős _z_ koordinátájánal 0-ra állítása. Alaptámadások töltöttségi idejének beállítása. Másodpercenként a regenerációkat és spellek töltöttségi idejének beállítása, majd UI frissítése, másodpercek beállítása.
 * `setSpellTextOnCD(Text cText, float cooldownMax, float cooldownATM)` Egy adott spell ikonjának töltöttségi idejét beállítja egy adott szövegre.
 * `SetHealthUI()` UI elemek (**Slider**, **HP** és **Mana**) beállítása.
 * `SetStats()` Statok szövegének beállítása.
+
 ### Privát 
 * `SetOnClicks()` Beállítja a hős **inventory**-jában lévő **Slot**-oknak az `onClickListener`-jüket, ami meghívja az `UseItem` függvényt. Beállítja a hősre felvehető tárgyak **Slot**-jainak az `onClickListener`-jüket, ami meghívja az `UnEquipItem` függvényt.
 * `UnEquipItem(Slot slot)` Ha van hely az inventoryban, akkor belerakja az adott **Slot** tárgyát az **inventory**-ba.
 * `UseItem(int i)` Az tárgy **tag** attribútumától függően vagy felveszi a tárgyat, vagy elhasznál egy **Poti**t. Ezután beállítja a hős statjait.
-* `EquipItemByLocation` Az **inventory** egy adott pozíciójába
-* 
-* 
-* 
-* 
-* 
+* `EquipItemByLocation(int locationInInventory, Slot slotToEquiep)` Az **inventory** egy adott pozíciójából egy adott slot-ba felvesz egy itemet, ha érvényes a  pozíció. Ezután beállítja a hős statjait.
+* `EnemyKilled(MobDeathEventInfo mdei)` Függvény, ami meghívódik, ha egy **MobDeathEventInfo** esemény hajtódik végbe. Ha az adott hős ölte meg az egységet, akkor tapasztalati pontot kap.
+* ` EnemyKilled(SpawnerDeathEventInfo udei)` Függvény, ami meghívódik, ha egy **SpawnerDeathEventInfo ** esemény hajtódik végbe. Ha az adott hős ölte meg a **spawner**-t, akkor tapasztalati pontot kap.
 
 
 
