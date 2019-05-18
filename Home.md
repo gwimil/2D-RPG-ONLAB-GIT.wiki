@@ -20,7 +20,7 @@ Mindegyik hősnek külön szintje van. A szerzett tapasztalati pontok szétoszt�
 ### Inventory és tárgyak
 Minden hőshöz tartozik saját _inventory_, amelyen belül a felvett _item_-eit tárolja el. Ezen kívül minden hős fel bír magára venni egy sisakot, egy mellvértet, egy fegyvert, egy cipőt és egy kesztyűt, amelyek a hősök _stat_-jait növelik.
 A játékban különböző tárgyak találhatók meg, potion-ök, felvehető tárgyak, és egyéb tárgyak.
-1. A `potion`-ök felhasználásával egy játékos ideiglenesen erősítést, vagy netán gyengítést 
+1. A _potion_-ök felhasználásával egy játékos ideiglenesen erősítést, vagy netán gyengítést 
 kaphat.
 2. Felvehető tárgyakat, a hős fel bírja magára venni.
 3. Egyéb tárgyak lehetnek küldetéshez szükségesek, később majd eladni is el lehet őket.
@@ -28,6 +28,7 @@ Ezeken kívül található egy **ItemManager.cs**, amiben az összes tárgy megt
 ### Képességek
 Mindegyik hősnek saját fegyverei és képességei vannak. A hős szintjének növelésével elérhető lesznek további képességek. Ha egy képességet használata elér egy bizonyos mennyiséget, akkor az erősebb lesz. Mindegyik képesség _mana_-ba kerül és csak bizonyos időközönként lehet használni újra.
 A **Ranger** alapból egy nyilat bír kilőni, de ha eléri a kettes szintet, akkor _unlock_-olódik az 1-es számú _spell_-je, amivel 5 irányba tud kilőni nyilat egyszerre.
+A **Mage** egy kis szélességű lövedéket tud használni, majd második szinten egy nagyobb szélességű tűzcsóvát, ami többet sebez.
 ### Scriptek
 * Hero.cs
 * Mage.cs
@@ -39,6 +40,22 @@ A **Ranger** alapból egy nyilat bír kilőni, de ha eléri a kettes szintet, ak
 * Equippable.cs
 * Potions.cs
 * ItemManager.cs
-## 
+* Projectiles.cs
+## Küldetések
+### Leírás
+A hősök küldetéseket teljesíthetnek, amelyeket egymás után teljesíthetnek.
+Küldetések lehetnek például:
+1. Ölj meg X db ellenséges egységet
+2. Szedj össze X db tárgyat
+### Scriptek
+* QuestManager
+* Quest
+* KillNumberOfEnemiesQuest
+* EventInfo
+* EventSystem
+## Ellenségek
+### Leírás
+
+
 
 
