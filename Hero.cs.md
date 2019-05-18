@@ -65,6 +65,23 @@ El vannak tárolva attribútumonként a:
 * `abstract UseSkill(int i);` Hős bizonyos **képességének **használata.
 * `AddItemToInventory(Items i)` Hős **inventory**-jába egy adott tárgy felvétele.
 ### Protected
+* `Start()` Attribútumok **inicializálása**, **event**-ekre való feliratkozás.
+* `Update()` Hős _z_ koordinátájánal 0-ra állítása. Alaptámadások töltöttségi idejének beállítása. Másodpercenként a regenerációkat és spellek töltöttségi idejének beállítása, majd UI frissítése, másodpercek beállítása.
+* `setSpellTextOnCD(Text cText, float cooldownMax, float cooldownATM)` Egy adott spell ikonjának töltöttségi idejét beállítja egy adott szövegre.
+* `SetHealthUI()` UI elemek (**Slider**, **HP** és **Mana**) beállítása.
+* `SetStats()` Statok szövegének beállítása.
+### Privát 
+* `SetOnClicks()` Beállítja a hős **inventory**-jában lévő **Slot**-oknak az `onClickListener`-jüket, ami meghívja az `UseItem` függvényt. Beállítja a hősre felvehető tárgyak **Slot**-jainak az `onClickListener`-jüket, ami meghívja az `UnEquipItem` függvényt.
+* `UnEquipItem(Slot slot)` Ha van hely az inventoryban, akkor belerakja az adott **Slot** tárgyát az **inventory**-ba.
+* `UseItem(int i)` Az tárgy **tag** attribútumától függően vagy felveszi a tárgyat, vagy elhasznál egy **Poti**t. Ezután beállítja a hős statjait.
+* `EquipItemByLocation` Az **inventory** egy adott pozíciójába
+* 
+* 
+* 
+* 
+* 
+
+
 
 
 
