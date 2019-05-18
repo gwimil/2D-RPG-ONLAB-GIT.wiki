@@ -1,7 +1,7 @@
 # Mage.cs
 [Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
-**Mage** hős támadásai és tapasztalati pont szerzése
+**Mage** hős támadásai és tapasztalati pont szerzése.
 ## Attribútumok
 ### Publikus
 * Referencia az alap támadás Projectile-ra(Projectile)
