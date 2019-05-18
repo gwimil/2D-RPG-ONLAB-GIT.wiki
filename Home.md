@@ -63,9 +63,60 @@ Ellenségek fajtái éppen:
 3. _Spawner_-ek amelyek valamilyen egységet hoznak létre maguk köré. Ha megsemmisül, akkor a létrehozott egységei is megsemmisülnek.
 
 Ezen ellenfelek mindegyike megtámadható, és elpusztítható. 
-Különböző egységeknek különböző támadásai és sebzéseik vannak. Az ellenséges egységek, ha meglátnak egy hőst akkor egyből az ő irányukba kezdenek el mozogni, majd ha elég közel értek elkezdenek támadni.
+Különböző egységeknek különböző támadásai és sebzéseik vannak. Az ellenséges egységek, ha meglátnak egy hőst akkor egyből az ő irányukba kezdenek el mozogni, majd ha elég közel értek elkezdenek **támadni**.
 Ellenfelek megjelenhetnek bármilyen pályarészen.
-Ha egy ellenséges egység megsemmisül, akkor egy zsákot dob maga után, ami egy tárgyat tartalmaz. Ezt a tárgyat egy hős felveheti, ami után a zsák eltűnik.
-### Script
+Ha egy ellenséges egység megsemmisül, akkor egy **zsákot** dob maga után, ami egy **tárgyat** tartalmaz. Ezt a tárgyat egy hős felveheti, ami után a zsák eltűnik.
+### Scriptek
+* Mobs.cs
+* Non_AgressiveEnemy.cs
+* AgressiveMageEnemy.cs
+* EnemySpawner.cs
+* Bag.cs
+
+## UI és Megjelenés
+### Kamera
+Kétféle kameratípus található a játékban.
+1. **Magától táguló kamera**, amelynél egyre nagyobb területet láthatunk be, minél messzebb vannak egymástól a játékosok.
+2. **Osztott kamera,** amely szétválik, így mindegyik hőst külön kamera fogja nézni.
+
+Ezek a kamerák felváltva fognak működni, ha egy bizonyos távolság kialakul két hős között, akkor az **osztott kamera** lép érvényességbe. Ha egy bizonyos távolságon belül van két hős akkor a **táguló kamera** lép érvényességbe
+### UI
+Több különböző UI elem van a játéknak:
+1. Inventory UI
+2. HP
+3. Mana
+4. Képesség
+
+Mindegyik hős külön rendelkezik mind a négy típusú UI elemmel. Egy hőshöz tartozó UI elemek szorosan kapcsolódnak egymáshoz és a kamerához.
+A hőshöz tartozó **UI elemek** mindig a képernyő azon az oldalán jelenik meg, amelyiken éppen a hős tartózkodik. Ezt a hősök egymáshoz lévő viszonya határozza meg. Ha az egyik hős x koordinátája eddig kissebb volt egy másikénál, de utána nagyobb lesz, akkor az UI megváltozik. A legkisebb x koordinátájú hős UI-a van bal oldalt, a legnagyobb x koordinátájú hős UI-a van jobb oldalt. Ez mind a két kamera módon ugyanúgy működnek.
+Az **Inventory UI**-ban a játékosok a mozgást befolyásoló billentyűzet gombokkal bírnak mozogni, egérre nincsen szükség.
+### Menű
+A menüben lehet kiválasztani a játékosok számát, és a hozzájuk tartozó hősöket. 
+Itt a mozgást befolyásoló billentyűzet gombokkal lehet mozogni, egérre nincsen szükség.
+### Scriptek
+* CameraControll.cs
+* CameraManager.cs
+* UIManager.cs
+* Menu.cs
+* MyButton.cs
+* MyEventSystem.cs
+* MyEventSystemProvider.cs
+## Egyéb
+### Teleportáló
+Egy objektum amibe, ha egy hős belemegy, egy másik objektum pozíciójára fog érkezni.
+* SimpleTeleporter.cs
+
+Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre teleportál.
+* TeleportTrigger.cs
+
+### JátékMenedzser
+* GameManager.cs
+
+### Egyéb Scriptek
+* Spinner.cs
+* MenuData.cs
+
+
+
 
 
