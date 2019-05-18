@@ -1,18 +1,22 @@
 # CameraControll
+[Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
 Távolodó Kamera működéséért felelős Script.
 ## Attribútumok
-* `public float m_DampTime = 0.2f;` Hozzávetőleges idő a kamerának az újrafókuszáláshoz
-* `public float m_ScreenEdgeBuffer = 4f;` Helya legalsó és legfölső célpont és a képernyő széle között
-* `[HideInInspector] public float requiredSize;` Kamera kívánt mérete
-* `[HideInInspector] public Transform[] m_Targets;` Minden célpont amit a kamerának számításba kell vennie.
-* `private Camera m_Camera; ` Kamera referencia
-* `private float m_ZoomSpeed; ` Referencia sebesség az ortografikus méret sima csillapítására.
-* `private Vector2 m_MoveVelocity;` Referencia sebesség a pozíció sima csillapítására.
-* `private Vector2 m_DesiredPosition;` A pozíció, amerre a kamera mozogni fog. 
+### Publikus
+* Hozzávetőleges idő a kamerának az újrafókuszáláshoz(float)
+* Hely a legalsó és legfölső célpont és a képernyő széle között(float)
+* Kamera kívánt mérete(float)
+* Minden célpont amit a kamerának számításba kell vennie(Transform[])
+
+### Privát
+* Kamera referencia(Camera)
+*  Referencia sebesség az ortografikus méret sima csillapítására(floot)
+* Referencia sebesség a pozíció sima csillapítására(Vector2)
+* A pozíció, amerre a kamera mozogni fog(Vector2)
 
 ## Függvények
-* `Awake` Változók inicializálása
+* `Awake` Változók inicializálása.
 * `FixedUpdate` Ha a kamera aktív akkor fusson a többi függvény.
 * `Move` Átlagos pozíció megtalálása és kamera mozgatása.
 * `FindAvaragePosition` Az összes célpont beleszámításával meghatározza a függvény, a célpontok átlagos pozícióját.
