@@ -32,8 +32,8 @@ A **Ranger** alapból egy nyilat bír kilőni, de ha eléri a kettes szintet, ak
 A **Mage** egy kis szélességű lövedéket tud használni, majd második szinten egy nagyobb szélességű tűzcsóvát, ami többet sebez.
 ### Scriptek
 * [Hero.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Hero.cs)
-* Mage.cs
-* Ranger.cs
+* [Mage.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Mage.cs)
+* [Ranger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Ranger.cs)
 * Player.cs
 * Inventory.cs
 * Slot.cs
