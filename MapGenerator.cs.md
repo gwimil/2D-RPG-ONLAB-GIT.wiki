@@ -3,7 +3,7 @@
 ## Leírás
 Procedurális barlang generálása Sejtautomata modell segítségével.
 ## Struktúrák
-* 
+* [Coord](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MapGenerator_Coord)
 ## Attribútumok
 ### Publikus
 * Szélesség(int)
