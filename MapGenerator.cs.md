@@ -17,8 +17,11 @@ Procedurális barlang generálása Sejtautomata modell segítségével.
 ## Függvények
 ### Publikus
 * `Start()` Procedurális barlang legenerálása.
-* `GenerateMap()` Barlang mátrix inicializálása, barlang mátrix véletlenszerű feltöltése, barlang mátrix simítása, barlang mátrix feldolgozása. Új határt tartalmazó barlang mátrix létrehozása, majd átadása egy új **MeshGenerator** objektumnak.
+* `GenerateMap()` Barlang mátrix inicializálása, barlang mátrix véletlenszerű feltöltése, barlang mátrix simítása, barlang mátrix feldolgozása. A barlangmátrix területén ha van kis valamilyen kis területnyi fal vagy üres hely, akkor azokat eltünteni. Új határt tartalmazó barlang mátrix létrehozása, majd átadása egy új **MeshGenerator** objektumnak.
 * `RandomFillMap()` A barlangmátrixot feltölti vagy megadott mag alapján, vagy véletlenül generált mag alapján. A barlangmátrix szélei mindig egy-es értéket kapnak(fal), a többinek az értéke a megadott százalékos értéktől függ.
 * `SmoothMap()` Ha egy adott hely mellett egy megadott értéknél több fal/üres hely van, akkor az adott hely fal/üres hely lesz.
 * `GetSurroundingWallCount(int gridX, int gridY)` Összeszámolja hogy egy adott hely mellett mennyi fal van.
-
+* `List<Coord> GetReagionTiles(int startX, int startY)` Visszaad egy régiónyi csempét, amelyek egymás mellett vannak, és nincs közöttük fal. Új lista a csempék eltárolásához és új mátrix ahol eltároljuk megnéztünk-e egy adott csempét. Ezután végigmegyünk a barlangmátrixon amíg nem ütközünk falba.
+* `IsInMapRange(int x, int y)` Visszaadja, hogy a két koordináta barlangmátrixban területén van-e.
+* `GetRegions(int tileType)` Egy adott csempetípus alapján visszaadja az összes olyan területet, ami ilyen csempetípustból van.
+* `ProcessMap()` Megkeresi a fal- vagy üres területeket/régiókat. Ha egy terület kevesebb csempéből áll, mint egy adott érték, akkor eltünteti azt a területet. Ha a terület eddig fal volt akkor üres terület lesz, ha eddig üres volt akkor fal lesz.
