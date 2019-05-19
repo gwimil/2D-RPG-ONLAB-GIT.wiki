@@ -19,11 +19,9 @@ A játékban két karakter található, egy **Mage**(Varázsló) és egy **Range
 Mindegyik hősnek külön szintje van. A szerzett tapasztalati pontok szétosztódnak az éppen jelenlévő hősök között.
 ### Inventory és tárgyak
 Minden hőshöz tartozik saját _inventory_, amelyen belül a felvett _item_-eit tárolja el. Ezen kívül minden hős fel bír magára venni egy sisakot, egy mellvértet, egy fegyvert, egy cipőt és egy kesztyűt, amelyek a hősök _stat_-jait növelik.
-A játékban különböző tárgyak találhatók meg, potion-ök, felvehető tárgyak, és egyéb tárgyak.
-1. A _potion_-ök felhasználásával egy játékos ideiglenesen erősítést, vagy netán gyengítést 
-kaphat.
-2. Felvehető tárgyakat, a hős fel bírja magára venni.
-3. Egyéb tárgyak lehetnek küldetéshez szükségesek, később majd eladni is el lehet őket.
+A játékban különböző tárgyak találhatók meg, felvehető tárgyak, és egyéb tárgyak.
+1. Felvehető tárgyakat, a hős fel bírja magára venni.
+2. Egyéb tárgyak lehetnek küldetéshez szükségesek, később majd eladni is el lehet őket.
 
 Ezeken kívül található egy **ItemManager.cs**, amiben az összes tárgy megtalálható.
 ### Képességek
@@ -39,7 +37,6 @@ A **Mage** egy kis szélességű lövedéket tud használni, majd második szint
 * [Slot.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Slot.cs)
 * [Items.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Items.cs)
 * [Equippable.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Equippable.cs)
-* Potions.cs
 * [ItemManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ItemManager.cs)
 * [Projectiles.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Projectile.cs)
 ## Küldetések
