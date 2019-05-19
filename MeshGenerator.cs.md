@@ -9,8 +9,12 @@
 ## Attribútumok
 ### Publikus
 * Négyzetrács referencia(SquareGrid)
+### Privát
+* Csúcsok pozíciójának listája(List<Vector3>)
+* Háromszögek listája(List<int>)
 ## Függvények
 ### Publikus
 * `GenerateMesh(int[,] map, float squareSize)`  -----------------
 * `TriangulateSquare(Square square)` Egy megadott négyzet konfigurációs pontja alapján egy Mesh-t létrehozunk megadott számú pontból.
-* `MeshFromPoints(params Node[] points)`
+* `MeshFromPoints(params Node[] points)` 
+* `AssignVertices(Node[] points)` Ha nincs beállítva egy ponton(**Node**) vertexIndex, akkor beállítjuk a csúcsok pozíció listájának számával, majd hozzáadjuk a pontot ehhez a listához.
