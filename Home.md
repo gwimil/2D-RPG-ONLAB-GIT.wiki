@@ -107,13 +107,15 @@ Egy objektum amibe, ha egy hős belemegy, egy másik objektum pozíciójára fog
 * [SimpleTeleporter.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/SimpleTeleporter.cs)
 Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre teleportál.
 * [TeleportTrigger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/TeleportTrigger.cs)
+Teleportáló, ami elteleportál egy játékost vagy egy fix pozícióra vagy a teleportálandó objektumhoz. A teleportálás történhet valamilyen inputra, vagy egyből.
 
 ### JátékMenedzser
 * [GameManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/GameManager.cs)
+A Játék menedzseléésért felelős Script.
 
 ### Egyéb Scriptek
-* [Spinner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Spinner.cs)
-* [MenuData.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MetaData.cs)
+* [Spinner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Spinner.cs) Objektumok forgatása.
+* [MenuData.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MetaData.cs) Statikus adatok.
 ## Megjegyzések
 ### NameSpace
 A legtöbb Script, az _EventCallbacks_ namespace-ben található.
