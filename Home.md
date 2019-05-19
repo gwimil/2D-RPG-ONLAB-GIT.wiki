@@ -64,7 +64,7 @@ Különböző egységeknek különböző támadásai és sebzéseik vannak. Az e
 Ellenfelek megjelenhetnek bármilyen pályarészen.
 Ha egy ellenséges egység megsemmisül, akkor egy **zsákot** dob maga után, ami egy **tárgyat** tartalmaz. Ezt a tárgyat egy hős felveheti, ami után a zsák eltűnik.
 ### Scriptek
-* [Mobs.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
+* [Mobs.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Mobs.cs)
 * [Non_AgressiveEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Non_AgressiveEnemy.cs)
 * [AgressiveMageEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/AgressiveMageEnemy.cs)
 * [EnemySpawner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/EnemySpawner.cs)
