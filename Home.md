@@ -109,11 +109,11 @@ Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre t
 * [TeleportTrigger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/TeleportTrigger.cs)
 
 ### JátékMenedzser
-* GameManager.cs
+* [GameManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/GameManager.cs)
 
 ### Egyéb Scriptek
-* Spinner.cs
-* MenuData.cs
+* [Spinner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Spinner.cs)
+* [MenuData.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MetaData.cs)
 ## Megjegyzések
 ### NameSpace
 A legtöbb Script, az _EventCallbacks_ namespace-ben található.
