@@ -11,7 +11,7 @@ A játékban éppen most 2 különböző pályarész található, amit sokfélek
 ### Scriptek
 * [ObjectArray.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ObjectArray.cs)
 * [MapGenerator.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MapGenerator.cs)
-* MeshGenerator.cs
+* [MeshGenerator.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MeshGenerator.cs)
 ## Karakter
 ### Leírás
 A játékban a játékos és a hős karakterek el vannak különítve egymástól. Az elején ki lehet választani a játékosok számát(1-3), majd mindegyik játékos bír magához egy hőst választani. Mindegyik játékos egyszerre egy hőst irányíthat. A játékoshoz egy hős szorosan hozzá van kapcsolódva. Az irányítás nem a hőshöz van kötve, hanem a játékoshoz, a játékoshoz tartozik az input, ami kivált egy eseményt a saját hősénél.
