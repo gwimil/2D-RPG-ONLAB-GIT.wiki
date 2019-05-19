@@ -15,4 +15,4 @@ Egy négyzetet reprezentál.
 * Konfiguráció, eltárolja melyik sarkokban van fal(int)
 ## Függvények
 ### Publikus
-* `Square(ControlNode _topLeft, ControlNode _topRight, ControlNode _bottomRight, ControlNode _bottomLeft)` Konstruktor, ami beállítja a sarokban lévő változókat, majd a sarokban lévő pontok segítségével beállítja a köztes pontokat. Beállítja a konfigurációt a sarokban lévő pontok segítségével.
+* `Square(ControlNode _topLeft, ControlNode _topRight, ControlNode _bottomRight, ControlNode _bottomLeft)` Konstruktor, ami beállítja a sarokban lévő változókat, majd a sarokban lévő pontok segítségével beállítja a köztes pontokat. Beállítja a konfigurációt a sarokban lévő pontok segítségével. (bal alsó: 1, bal felső: 8, jobb alsó: 2, jobb felső 4)
