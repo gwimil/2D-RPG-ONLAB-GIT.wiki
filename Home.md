@@ -96,17 +96,17 @@ Itt a mozgást befolyásoló billentyűzet gombokkal lehet mozogni, egérre ninc
 ### Scriptek
 * [CameraControll.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/CameraControll.cs)
 * [CameraManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/CameraManager.cs)
-* UIManager.cs
-* Menu.cs
-* MyButton.cs
-* MyEventSystem.cs
-* MyEventSystemProvider.cs
+* [UIManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/UIManager.cs)
+* [Menu.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Menu.cs)
+* [MyButton.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MyButton.cs)
+* [MyEventSystem.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MyEventSystem.cs)
+* [MyEventSystemProvider.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MyEventSystemProvider.cs)
 ## Egyéb
 ### Teleportáló
 Egy objektum amibe, ha egy hős belemegy, egy másik objektum pozíciójára fog érkezni.
 * [SimpleTeleporter.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/SimpleTeleporter.cs)
 Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre teleportál.
-* TeleportTrigger.cs
+* [TeleportTrigger.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/TeleportTrigger.cs)
 
 ### JátékMenedzser
 * GameManager.cs
