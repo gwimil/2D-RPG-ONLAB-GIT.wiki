@@ -2,6 +2,7 @@
 [Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
 Egy olyan küldetést reprezentál, ahol egy adott ellenségből egy adott mennyiséget meg kell ölni.
+A [Quest.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Quest.cs) osztályból származik le.
 ## Attribútumok
 ### Publikus
 * Ellenség típusa, amit meg kell ölni(Mobs)
