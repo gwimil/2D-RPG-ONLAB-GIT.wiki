@@ -13,3 +13,5 @@ Egy barlangban lévő régiót/szobát reprezentál.
 * `Room()` Üres konstruktor.
 * `Room(List<Coord> roomTiles, int[,] map)` Konstruktor ami inicializálja a a változókat.
 * `static ConnectRooms(Room roomA, Room roomB)` Összekapcsol két szobát. 
+* `IsConnected(Room otherRoom)` Össze van-e kötve ez a szoba egy adott szobával.
+* `CompareTo(Room otherRoom)` Összehasonlítja a szoba méretét egy adott szoba méretével.
