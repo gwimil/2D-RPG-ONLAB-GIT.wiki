@@ -14,3 +14,10 @@ Egy lövedék reprezentálása.
 * Referencia az ős Transform-jára(Transform)
 ## Függvények
 ### Publikus
+* `setDirection(Vector2 m)` A lövedék irányának és forgatásának beállítása.
+### Privát
+* `Start()` Változók inicializálása.
+* `Update()` Élettartam beállítása. Ha az élettartam eléri a maximumot, akkor megsemmisül az objektum.
+* `FixedUpdate()` Objektum mozgatása.
+* `OnTriggerEnter2D(Collider2D other)` A lövedék és az összeütközött objektum **tag**-jei alapján megsebzi az összeütközött objektumot, vagy nem csinál semmit. Végül megsemmisül a lövedék.
+
