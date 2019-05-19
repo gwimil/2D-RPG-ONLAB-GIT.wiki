@@ -41,7 +41,7 @@ A **Mage** egy kis szélességű lövedéket tud használni, majd második szint
 * [Equippable.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Equippable.cs)
 * Potions.cs
 * [ItemManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ItemManager.cs)
-* Projectiles.cs
+* [Projectiles.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Projectile.cs)
 ## Küldetések
 ### Leírás
 A hősök küldetéseket teljesíthetnek, amelyeket egymás után teljesíthetnek.
@@ -49,11 +49,11 @@ Küldetések lehetnek például:
 1. Ölj meg X db ellenséges egységet
 2. Szedj össze X db tárgyat
 ### Scriptek
-* QuestManager
-* Quest
-* KillNumberOfEnemiesQuest
-* EventInfo
-* EventSystem
+* [QuestManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/QuestManager.cs)
+* [Quest.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Quest.cs)
+* [KillNumberOfEnemiesQuest.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/KillNumberOfEnemiesQuest.cs)
+* [EventInfo.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/EventInfo.cs)
+* [EventSystem.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/EventSystem.cs)
 ## Ellenségek
 ### Leírás
 A játékban ellenséges egységek találhatók. Ezek az ellenséges egységek vagy alapból megtalálhatók, vagy egy _spawner_ segítségével jöhetnek létre.
@@ -67,10 +67,10 @@ Különböző egységeknek különböző támadásai és sebzéseik vannak. Az e
 Ellenfelek megjelenhetnek bármilyen pályarészen.
 Ha egy ellenséges egység megsemmisül, akkor egy **zsákot** dob maga után, ami egy **tárgyat** tartalmaz. Ezt a tárgyat egy hős felveheti, ami után a zsák eltűnik.
 ### Scriptek
-* Mobs.cs
-* Non_AgressiveEnemy.cs
-* AgressiveMageEnemy.cs
-* EnemySpawner.cs
+* [Mobs.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
+* [Non_AgressiveEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Non_AgressiveEnemy.cs)
+* [AgressiveMageEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/AgressiveMageEnemy.cs)
+* [EnemySpawner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/EnemySpawner.cs)
 * Bag.cs
 
 ## UI és Megjelenés
