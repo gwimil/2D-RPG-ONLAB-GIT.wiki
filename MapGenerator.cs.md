@@ -3,7 +3,7 @@
 ## Leírás
 Procedurális barlang generálása Sejtautomata modell segítségével.
 ## Osztályok
-* 
+* [Room](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MapGenerator_Room)
 ## Struktúrák
 * [Coord](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MapGenerator_Coord)
 ## Attribútumok
@@ -27,3 +27,6 @@ Procedurális barlang generálása Sejtautomata modell segítségével.
 * `IsInMapRange(int x, int y)` Visszaadja, hogy a két koordináta barlangmátrixban területén van-e.
 * `GetRegions(int tileType)` Egy adott csempetípus alapján visszaadja az összes olyan területet, ami ilyen csempetípustból van.
 * `ProcessMap()` Megkeresi a fal- vagy üres területeket/régiókat. Ha egy terület kevesebb csempéből áll, mint egy adott érték, akkor eltünteti azt a területet. Ha a terület eddig fal volt akkor üres terület lesz, ha eddig üres volt akkor fal lesz.
+* `ConnectClosestRooms(List<Room> allRooms, bool forceAccessibilityFromMainRoom = false)` 
+Létrehoz két új szoba listát. Szétszedi azokat a szobákat amelyek elérhetők a fő szobából és amelyek nem elérhetők, vagy mindkét listába belerakja az összes szobát. Végigmegy mindkét listán, megkeresi a két egymáshoz legközelebb álló szobát és ha van ilyen akkor összeköti egymással, majd ha nincs mindegyik szoba összekötve, akkor meghívja magát.
+* `SetAccessibleFromMainRoom()` Megnéz
