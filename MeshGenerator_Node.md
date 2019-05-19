@@ -1,7 +1,7 @@
 # Node
 [Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MeshGenerator.cs)
 ## Leírás
-Egy négyszög sarkát reprezentál
+Négyszög két sarka közötti felezőpontot reprezentálja
 ## Attribútum
 ### Publikus
 * Sarok pozíciója(Vector3)
