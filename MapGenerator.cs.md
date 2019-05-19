@@ -2,6 +2,8 @@
 [Vissza](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki)
 ## Leírás
 Procedurális barlang generálása Sejtautomata modell segítségével.
+## Struktúrák
+* 
 ## Attribútumok
 ### Publikus
 * Szélesség(int)
