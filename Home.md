@@ -10,7 +10,7 @@ A játékban éppen most 2 különböző pályarész található, amit sokfélek
 2. Procedurálisan generált barlangok is megtalálhatók, melyek minden egyes alkalommal újra vannak generálva.
 ### Scriptek
 * [ObjectArray.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/ObjectArray.cs)
-* MapGenerator.cs
+* [MapGenerator.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/MapGenerator.cs)
 * MeshGenerator.cs
 ## Karakter
 ### Leírás
