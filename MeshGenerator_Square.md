@@ -12,6 +12,7 @@ Egy négyzetet reprezentál.
 * Alul lévő köztes pont(Node)
 * Bal oldalt lévő köztes pont(Node)
 * Jobb oldalt lévő köztes pont(Node)
+* Konfiguráció, eltárolja melyik sarkokban van fal(int)
 ## Függvények
 ### Publikus
-* `Square(ControlNode _topLeft, ControlNode _topRight, ControlNode _bottomRight, ControlNode _bottomLeft)` Konstruktor, ami beállítja a sarokban lévő változókat, majd a sarokban lévő változók segítségével beállítja a köztes pontokat.
+* `Square(ControlNode _topLeft, ControlNode _topRight, ControlNode _bottomRight, ControlNode _bottomLeft)` Konstruktor, ami beállítja a sarokban lévő változókat, majd a sarokban lévő pontok segítségével beállítja a köztes pontokat. Beállítja a konfigurációt a sarokban lévő pontok segítségével.
