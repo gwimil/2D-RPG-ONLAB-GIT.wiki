@@ -12,6 +12,7 @@
 ### Privát
 * Csúcsok pozíciójának listája(List<Vector3>)
 * Háromszögek listája(List<int>)
+* Egy adott sarokhoz tartozó háromszög lista(Dictionary<int,List<Tringale>>)
 ## Függvények
 ### Publikus
 * `GenerateMesh(int[,] map, float squareSize)` Változók inicializálása, a négyzetekből háromszögekké alakító funkció meghívása minden négyzetrácslista elemre.-----------------
