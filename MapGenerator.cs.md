@@ -29,4 +29,6 @@ Procedurális barlang generálása Sejtautomata modell segítségével.
 * `ProcessMap()` Megkeresi a fal- vagy üres területeket/régiókat. Ha egy terület kevesebb csempéből áll, mint egy adott érték, akkor eltünteti azt a területet. Ha a terület eddig fal volt akkor üres terület lesz, ha eddig üres volt akkor fal lesz. A szobákat rendezzük méret szerint csökkenő sorrendbe, majd a legnagyobb szobát fő szobának beállítjuk.
 * `ConnectClosestRooms(List<Room> allRooms, bool forceAccessibilityFromMainRoom = false)` 
 Létrehoz két új szoba listát. Szétszedi azokat a szobákat amelyek elérhetők a fő szobából és amelyek nem elérhetők, vagy mindkét listába belerakja az összes szobát. Végigmegy mindkét listán, megkeresi a két egymáshoz legközelebb álló szobát és ha van ilyen akkor összeköti egymással, majd ha nincs mindegyik szoba összekötve, akkor meghívja magát. Bármilyen szoba ami nincs kapcsolóva a fő szobához, erőltetve lesznek hogy keressenek kapcsolatot.
-* `SetAccessibleFromMainRoom()` Megnéz
+* `GetLine(Coord from, Coord to)` Adott két pont segítségével visszaadunk egy olyan pontokból álló listát, amelyek vonalat alkotnak. Ezeket a cserepek pozíciója segítségével kapjuk meg.
+* `CreatePassage(Room roomA, Room roomB, Coord tileA, Coord tileB)` Összekapcsolja a két adott szobát egymással, majd eltárol egy vonal listát, amit a két adott cserpé-ből számol ki. Ezután a lista összes pontján egy körben eltünteni a falakat.
+* `DrawCircle(Coord c, int r)` Egy adott ponttól egy adott távolságban lévő barlangmátrix pontokat nullára, üres helyer állítja.
