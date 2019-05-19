@@ -71,7 +71,7 @@ Ha egy ellenséges egység megsemmisül, akkor egy **zsákot** dob maga után, a
 * [Non_AgressiveEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Non_AgressiveEnemy.cs)
 * [AgressiveMageEnemy.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/AgressiveMageEnemy.cs)
 * [EnemySpawner.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/EnemySpawner.cs)
-* Bag.cs
+* [Bag.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/Bag.cs)
 
 ## UI és Megjelenés
 ### Kamera
@@ -95,7 +95,7 @@ A menüben lehet kiválasztani a játékosok számát, és a hozzájuk tartozó 
 Itt a mozgást befolyásoló billentyűzet gombokkal lehet mozogni, egérre nincsen szükség.
 ### Scriptek
 * [CameraControll.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/CameraControll.cs)
-* CameraManager.cs
+* [CameraManager.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/CameraManager.cs)
 * UIManager.cs
 * Menu.cs
 * MyButton.cs
@@ -104,8 +104,7 @@ Itt a mozgást befolyásoló billentyűzet gombokkal lehet mozogni, egérre ninc
 ## Egyéb
 ### Teleportáló
 Egy objektum amibe, ha egy hős belemegy, egy másik objektum pozíciójára fog érkezni.
-* SimpleTeleporter.cs
-
+* [SimpleTeleporter.cs](https://github.com/gwimil/2D-RPG-ONLAB-GIT/wiki/SimpleTeleporter.cs)
 Teleport Script, ami vagy egy megadott helyre, vagy egy véletlenszerű helyre teleportál.
 * TeleportTrigger.cs
 
