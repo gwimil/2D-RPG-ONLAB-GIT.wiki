@@ -11,4 +11,6 @@
 * Négyzetrács referencia(SquareGrid)
 ## Függvények
 ### Publikus
-
+* `GenerateMesh(int[,] map, float squareSize)`  -----------------
+* `TriangulateSquare(Square square)` Egy megadott négyzet konfigurációs pontja alapján egy Mesh-t létrehozunk megadott számú pontból.
+* `MeshFromPoints(params Node[] points)`
