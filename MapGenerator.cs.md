@@ -26,7 +26,7 @@ Procedurális barlang generálása Sejtautomata modell segítségével.
 * `List<Coord> GetReagionTiles(int startX, int startY)` Visszaad egy régiónyi csempét, amelyek egymás mellett vannak, és nincs közöttük fal. Új lista a csempék eltárolásához és új mátrix ahol eltároljuk megnéztünk-e egy adott csempét. Ezután végigmegyünk a barlangmátrixon amíg nem ütközünk falba.
 * `IsInMapRange(int x, int y)` Visszaadja, hogy a két koordináta barlangmátrixban területén van-e.
 * `GetRegions(int tileType)` Egy adott csempetípus alapján visszaadja az összes olyan területet, ami ilyen csempetípustból van.
-* `ProcessMap()` Megkeresi a fal- vagy üres területeket/régiókat. Ha egy terület kevesebb csempéből áll, mint egy adott érték, akkor eltünteti azt a területet. Ha a terület eddig fal volt akkor üres terület lesz, ha eddig üres volt akkor fal lesz.
+* `ProcessMap()` Megkeresi a fal- vagy üres területeket/régiókat. Ha egy terület kevesebb csempéből áll, mint egy adott érték, akkor eltünteti azt a területet. Ha a terület eddig fal volt akkor üres terület lesz, ha eddig üres volt akkor fal lesz. A szobákat rendezzük méret szerint csökkenő sorrendbe, majd a legnagyobb szobát fő szobának beállítjuk.
 * `ConnectClosestRooms(List<Room> allRooms, bool forceAccessibilityFromMainRoom = false)` 
 Létrehoz két új szoba listát. Szétszedi azokat a szobákat amelyek elérhetők a fő szobából és amelyek nem elérhetők, vagy mindkét listába belerakja az összes szobát. Végigmegy mindkét listán, megkeresi a két egymáshoz legközelebb álló szobát és ha van ilyen akkor összeköti egymással, majd ha nincs mindegyik szoba összekötve, akkor meghívja magát.
 * `SetAccessibleFromMainRoom()` Megnéz
